@@ -18,8 +18,6 @@ while t.is_alive():
 print("You can now open the file.")
 
 
-
-
 """Expected output:
 
 Download started...
